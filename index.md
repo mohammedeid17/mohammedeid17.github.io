@@ -1,9 +1,10 @@
+
 ---
-layout: default
+layout: home
 title: Happy Birthday Ya Khoukha 🎂
+list_title: أهم حدث في حياتي اليوم
 ---
 
-<h2>أهم حدث في حياتي اليوم</h2>
 
 {% if site.posts.size > 0 %}
 <ul>
