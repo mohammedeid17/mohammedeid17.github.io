@@ -1,0 +1,22 @@
+---
+---
+
+@import "minima";
+
+body {
+  background-image: url("/assets/images/IMG-20261024-WA0086.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.page-content {
+  background-color: transparent;
+}
+
+.wrapper {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 8px;
+}
