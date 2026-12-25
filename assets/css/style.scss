@@ -3,14 +3,13 @@
 
 @import "{{ site.theme }}";
 
-/* 1. Add a clean gradient or image background */
 /* 1. Add a clean background image */
-body {
-  background-image: url('/assets/css/IMG-20261024-WA0086.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+html, body {
+  background-image: url('/assets/css/IMG-20261024-WA0086.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
   min-height: 100vh;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
