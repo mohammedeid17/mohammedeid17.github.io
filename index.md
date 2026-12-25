@@ -18,3 +18,7 @@ title: Happy Birthday Ya Khoukha 🎂
 {% else %}
 <p>No posts published yet.</p>
 {% endif %}
+---
+layout: home
+list_title: أهم حدث في حياتي اليوم
+---
