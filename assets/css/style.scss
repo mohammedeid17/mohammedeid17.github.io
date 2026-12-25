@@ -3,29 +3,60 @@
 
 @import "{{ site.theme }}";
 
-/* 1. Add a clean background image */
+/* 1. Full-screen background image */
 html, body {
+  background-color: transparent !important;
   background-image: url('/assets/css/IMG-20261024-WA0086.jpg') !important;
   background-size: cover !important;
   background-position: center !important;
   background-repeat: no-repeat !important;
   background-attachment: fixed !important;
   min-height: 100vh;
+  margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #2d3748;
 }
 
-/* 2. Turn the main content area into a clean white card so text is easy to read */
+/* 2. Frosted-glass white card for main content */
 .container-lg {
-  background-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(8px);
   padding: 2.5rem;
-  margin-top: 3rem;
-  margin-bottom: 3rem;
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-top: 3.5rem;
+  margin-bottom: 3.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
 }
 
-/* 3. Style the main title */
+/* 3. Typography and headings */
+h1, h2, h3 {
+  color: #1a202c;
+  font-weight: 700;
+}
+
 h1 a {
   color: #1a202c !important;
   text-decoration: none;
+}
+
+/* 4. Clean links and subtle hover effect */
+a {
+  color: #2b6cb0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #1a365d;
+  text-decoration: underline;
+}
+
+/* 5. Mobile responsiveness */
+@media (max-width: 768px) {
+  .container-lg {
+    padding: 1.5rem;
+    margin: 1.5rem 1rem;
+    border-radius: 12px;
+  }
 }
