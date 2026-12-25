@@ -1,0 +1,27 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* 1. Add a clean gradient or image background */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 2. Turn the main content area into a clean white card so text is easy to read */
+.container-lg {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* 3. Style the main title */
+h1 a {
+  color: #1a202c !important;
+  text-decoration: none;
+}
