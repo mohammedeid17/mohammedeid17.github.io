@@ -1,5 +1,5 @@
 ---
-title: Welcome to my blog
+title: Happy Birthday Ya Khoukha 🎂
 ---
 
 <h1>{{ page.title }}</h1>
