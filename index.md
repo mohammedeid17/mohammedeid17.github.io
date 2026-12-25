@@ -2,8 +2,6 @@
 title: Happy Birthday Ya Khoukha 🎂
 ---
 
-<h1>{{ page.title }}</h1>
-
 {% if site.posts.size > 0 %}
 <ul>
   {% for post in site.posts %}
