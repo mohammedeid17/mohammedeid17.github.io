@@ -4,8 +4,13 @@
 @import "{{ site.theme }}";
 
 /* 1. Add a clean gradient or image background */
+/* 1. Add a clean background image */
 body {
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background-image: url('/assets/IMG-20261024-WA0086.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   min-height: 100vh;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
