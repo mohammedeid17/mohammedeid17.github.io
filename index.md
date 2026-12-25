@@ -126,9 +126,9 @@ list_title: أهم حدث في حياتي اليوم
   <p class="bday-message">
     Today is all about celebrating you and the light you bring into my life. Wishing you a year filled with endless laughter, big dreams coming true, and unforgettable moments.
   </p>
-  <button class="wish-btn" onclick="celebrate()">✨ Make a Wish & Tap Me ✨</button>
+  <button class="wish-btn" onclick="celebrate()">✨ اضغطي هنا يا عسل ✨</button>
   <div id="secret-wish">
-    🌟 أمنيتي ليكي السنة دي إن كل أحلامك تتحقق وتفضلي دايماً مبسوطة ومحققة كل اللي بتتمنيه! 🎈🎁
+    🌟 مبسوط ان المكان عجبك!
   </div>
 </div>
 
